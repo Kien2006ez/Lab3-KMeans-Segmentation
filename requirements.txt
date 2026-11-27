@@ -1,0 +1,6 @@
+numpy>=1.23
+pandas>=2.0
+pillow>=10.0
+matplotlib>=3.7
+streamlit>=1.50
+# Tuỳ chọn: scikit-image (tạo lại ảnh mẫu bằng data_collection.py) và scikit-learn (kiểm chứng K-Means trong tuning.py --verify)
